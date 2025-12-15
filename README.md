@@ -15,6 +15,7 @@
 |:---------|:---------|:---------|
 | **[auto_billing.sh](./auto_billing.sh)** | ☁️ **GCP 账单调度**<br>自动扫描项目并均衡分配到有效的结算账户 | [查看详情](#-1-auto_billingsh) |
 | **[dev-trail-billing-accounts-rename.sh](./dev-trail-billing-accounts-rename.sh)** | 🏷️ **GCP 账户重命名**<br>批量为结算账户设置统一前缀和自增编号 | [查看详情](#-2-dev-trail-billing-accounts-renamesh) |
+| **[gcp-rename_and_link.sh](./gcp-rename_and_link.sh)** | 🚀 **一站式初始化**<br>交互式重命名 + 自动绑定项目（推荐新环境使用） | [查看详情](#-3-gcp-rename_and_linksh) |
 
 ---
 
@@ -70,6 +71,22 @@
 
   ✅ 已添加 1 个排除账号：
      - 012345-6789AB-CDEF01
+  ```
+
+<br>
+
+### 🔹 3. [gcp-rename_and_link.sh](./gcp-rename_and_link.sh)
+
+> **全流程初始化脚本**：将上述两个脚本的功能合二为一，适合新开通环境的快速初始化。
+
+- **工作流程**：
+  1. **交互式重命名**：运行重命名逻辑，支持排除特定账号。
+  2. **自动数据刷新**：重命名完成后自动重新扫描最新状态。
+  3. **智能绑定**：执行负载均衡绑定，确保所有项目都有序归位。
+
+- **一键运行**:
+  ```bash
+  bash <(curl -s https://raw.githubusercontent.com/james-6-23/kyxScripts/main/gcp-rename_and_link.sh)
   ```
 
 ---
