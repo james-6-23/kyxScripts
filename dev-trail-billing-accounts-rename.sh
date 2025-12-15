@@ -19,7 +19,7 @@ gcloud billing accounts list --filter="open=true" --format="table(ACCOUNT_ID,dis
 echo "-------------------------------------"
 echo ""
 
-read -p "是否需要排除某些账号不进行重命名？(y/N): " need_exclude
+read -p "是否需要排除某些账号不进行重命名？[y/N] (直接回车跳过): " need_exclude
 
 if [[ "$need_exclude" =~ ^[Yy]$ ]]; then
     echo ""
